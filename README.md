@@ -50,7 +50,7 @@ Viewing the upright 3D cut along each coordinate axis reveals how a single equat
 ![Full 3D Coordinate Axes Cut](One%203D%20cut%20of%20x%C2%B2%20%2B%20y%C2%B2_z%C2%B2%20%2B%20w%C2%B2_v%C2%B2%20%2B%20u%C2%B2%20%3D%2010%20%E2%80%94%20a%20double%20cone.png)
 
 ## Related Work
-* **Part I — Single-Ratio 6D Hypersurface & Bowtie Conoid:** Gipson, M. (2026). *A Six-Variable Hypersurface with a Rational Term (Bowtie Conoid)*. Zenodo. https://doi.org
+* **Part I — Single-Ratio 6D Hypersurface & Bowtie Conoid:** Gipson, M. (2026). *A Six-Variable Hypersurface with a Rational Term (Bowtie Conoid)*. Zenodo. (https://doi.org/10.5281/zenodo.24768784)
 
 ## Citation
 > Gipson, M. (2026). *Coupled Bowtie Conoid: A Six-Variable Hypersurface with Dual Rational Terms* (v1.0.0). Zenodo. https://zenodo.org (DOI: `10.5281/zenodo.24786045`)
