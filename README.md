@@ -1,6 +1,10 @@
 # Coupled Bowtie Conoid
 **Author:** Marty Gipson  
 **Date:** December 3, 2026  
+
+[![DOI](https://zenodo.org/badge/github/1481995236.svg)](https://zenodo.org)
+
+
 **Series:** Part II — Dual-Ratio Extension of the [Bowtie Conoid](https://doi.org/10.5281/zenodo.24768784)  
 
 ![The Coupled Bowtie Conoid](Hero%20%E2%80%94%20Coupled%20Bowtie%20Conoid.png)
@@ -49,5 +53,4 @@ Viewing the upright 3D cut along each coordinate axis reveals how a single equat
 * **Part I — Single-Ratio 6D Hypersurface & Bowtie Conoid:** Gipson, M. (2026). *A Six-Variable Hypersurface with a Rational Term (Bowtie Conoid)*. Zenodo. https://doi.org
 
 ## Citation
-> Gipson, M. (2026). *Coupled Bowtie Conoid: A Six-Variable Hypersurface with Dual Rational Terms* (v1.0.0). GitHub repository: https://github.com
-
+> Gipson, M. (2026). *Coupled Bowtie Conoid: A Six-Variable Hypersurface with Dual Rational Terms* (v1.0.0). Zenodo. https://zenodo.org (DOI: `10.5281/zenodo.24786045`)
