@@ -3,7 +3,7 @@
 **Date:** December 3, 2026  
 **Series:** Part II — Dual-Ratio Extension of the [Bowtie Conoid](https://doi.org)  
 
-![The Coupled Bowtie Conoid](a = 10 — Coupled Bowtie Conoid.png)
+![The Coupled Bowtie Conoid](Coupled%20Bowtie%20Conoid%20hero.png)
 
 ## Definition
 The **Coupled Bowtie Conoid** (also known as the **Coupled Bowtie Hypersurface** or **Gipson Coupled Bowtie Manifold**) is a six-variable rational algebraic hypersurface that links two independent rational ratio terms inside a bounded domain:
