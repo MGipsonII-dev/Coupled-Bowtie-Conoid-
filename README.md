@@ -1,7 +1,7 @@
 # Coupled Bowtie Conoid
 **Author:** Marty Gipson  
 **Date:** December 3, 2026  
-**Series:** Part II — Dual-Ratio Extension of the [Bowtie Conoid](https://doi.org)  
+**Series:** Part II — Dual-Ratio Extension of the [Bowtie Conoid](https://doi.org/10.5281/zenodo.24768784)  
 
 ![The Coupled Bowtie Conoid](Hero%20%E2%80%94%20Coupled%20Bowtie%20Conoid.png)
 
@@ -10,7 +10,7 @@ The **Coupled Bowtie Conoid** (also known as the **Coupled Bowtie Hypersurface**
 
 x² + (y² / z²) + (w² / v²) + u² = R²   (z ≠ 0, v ≠ 0)
 
-Whereas Part I ([Bowtie Conoid](https://doi.org)) coupled a single rational term (z² / w²) to a 4-ball radius, replacing a second additive coordinate pair with a rational ratio couples **two Bowtie Conoids** together across the bounded disk x² + u² ≤ R².
+Whereas Part I ([Bowtie Conoid](https://doi.org/10.5281/zenodo.24768784)) coupled a single rational term (z² / w²) to a 4-ball radius, replacing a second additive coordinate pair with a rational ratio couples **two Bowtie Conoids** together across the bounded disk x² + u² ≤ R².
 
 ## Orthographic & Perspective Views
 Viewing the upright 3D cut along each coordinate axis reveals how a single equation produces three distinct silhouettes—a waist-pinched cylinder in 3/4 view, a sharp hourglass bowtie down the x-axis, and a circular lens down the z-axis:
